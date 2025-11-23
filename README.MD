@@ -3,7 +3,7 @@
 This repository hosts the official landing page for **EOG-AHO-GNN**, a next-generation Hyperparameter Optimization (HPO) framework designed for high-dimensional search spaces.
 
 ### 🌐 Live Website
-https://yourname.github.io
+https://shravan-HPO.github.io
 
 ---
 
@@ -24,7 +24,7 @@ https://yourname.github.io
 2. Upload all files from this folder
 3. Enable GitHub Pages (automatic when repo name matches your domain)
 4. Your site will be live at:   
-   `https://yourname.github.io`
+   `https://shravan-HPO.github.io`
 
 ---
 
